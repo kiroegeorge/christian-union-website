@@ -7,4 +7,4 @@ A simple practice website developed to present Christian Union information, acti
 - CSS
 
 ### Live Demo
-🌐 [View Website](https://ychristianunionlink.netlify.app)
+🌐 [View Website](https://christianunionwebsite.netlify.app)
