@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUTCU</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!--NAVBAR-->
+    <section class="nav-container">
+        <nav class="navbar">
+            <div class="logo">
+                <h1>MUT<span class="one">CU</span></h1>
+            </div>
+            <div class="nav-links-container">
+                <ul class="links">
+                    <a href="./">Home</a>
+                    <a href="./">About</a>
+                    <a href="./Departments.html" target="_parent" rel="noopener noreferrer">Departments</a>
+                    <a href="./executive.html" target="_parent" rel="noopener noreferrer">Executive</a>
+                    <a href="./FAQ.html" target="_parent" rel="noopener noreferrer">FAQ</a>
+                    
+                </ul>
+            </div>
+                <a href="./contacts.html" class="contacts-button" target="_parent" rel="noopener noreferrer">contact us</a>
+            </nav>
+            <!-- DROPDOWN NAVBAR -->
+        <div class="navbar-toggle" onclick="toggleNavbar()">
+            <div class="bar bar1"></div>
+            <div class="bar bar2"></div>
+            <div class="bar bar3"></div>
+        </div>
+        <div class="dropdown-navbar" id="dropdownNavbar">
+            <a href="./">Home</a>
+            <a href="#about">About</a>
+            <a href="./Departments.html" target="_parent" rel="noopener noreferrer">Departments</a>
+            <a href="./executive.html" target="_parent" rel="noopener noreferrer">Executive</a>
+            <a href="./contacts.html" class="dropdown-contacts-button" target="_parent" rel="noopener noreferrer">Contact us</a>
+            <a href="./FAQ.html" target="_parent" rel="noopener noreferrer">FAQ</a>
+        </div>
+    </section>
+
+    <!-- HEADER -->
+    <header class="farm-header">
+
+        
+        <div class="carousel">
+            <img src="/images/images (1).jpeg" alt="">
+            <img src="/images/images.jpeg" alt="">
+        </div>
+        <div class="header-text visible" id="headerText">Welcome to<br>  MUTCU</div>
+        <div class="carousel-buttons">
+            <button class="carousel-button" id="prevBtn">&#10094;</button>
+            <button class="carousel-button" id="nextBtn">&#10095;</button>
+        </div>
+        <div class="status-bar">
+            <div class="status-dot active"></div>
+            <div class="status-dot"></div>
+        </div>
+     </header>
+     <section id="about us">
+        <h2>WHO WE ARE !</h2>
+        <div class="cu-description">
+            <p>A Christian Union (CU) is a faith-based organization often found in schools, colleges, universities, and other institutions.
+                 Our primary mission is to provide a community for Christians to gather, worship, and grow in their faith together. 
+                 We often organize activities such as Bible studies, prayer meetings, fellowship events, and outreach programs to support spiritual development and spread Christian teachings. 
+                 The aim is to create a supportive environment where members can build their relationship with God and with each other.</p>
+        </div>
+     </section>
+     <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-row">
+                <div class="footer-col">
+                    <h4>Quick links</h4>
+                    <ul>
+               <li> <a href="./">Home</a></li>
+                <li><a href="./">About</a></li>
+               <li><a href="./Departments.html" target="_parent" rel="noopener noreferrer">Departments</a></li>
+               <li> <a href="./executive.html" target="_parent" rel="noopener noreferrer">Executive</a></li>
+               <li><a href="./FAQ.html" target="_parent" rel="noopener noreferrer">FAQ</a></li>
+                
+                </div>
+             <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <li><label for="phone">Phone: <span>+254712345678</span></label></li>
+                    <li><label for="email">Email: <a href="mailto:mutcu@gmail.com">mutcu@gmail.com</a></label></li>
+                    <li><label for="address">Address: <span>Muranga,Kenya</span></label></li>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow us</h4>
+                    <div class="contact-icons">
+                        <a href="https://facebook.com" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" style="width: 30px; height: 30px;">
+                        </a>
+                        
+                        <a href="https://instagram.com" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" style="width: 30px; height: 30px;">
+                        </a>
+                        <a href="https://youtube.com" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png" alt="YouTube" style="width: 30px; height: 30px;">
+                        </a>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+    <section class="copyright">
+        <div>copyright&copy; 2025 & Developed by <a href="#h">Nicholas,Aaron,George,Caleb & Titus</a></div>
+    
+</footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
